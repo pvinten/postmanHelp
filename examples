@@ -1,0 +1,10 @@
+
+/* 
+this script sorts the JSON response by the 'id' field in ascending order
+this only works if the response is a JSON array of objects with an 'id' field, and will only test the results.
+it does not modify the actual response.
+
+*/
+var jsonData = pm.response.json().content;
+jsonData.sort((a, b) => a.id - b.id);
+
